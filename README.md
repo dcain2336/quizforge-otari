@@ -1,5 +1,11 @@
 # QuizForge — Otari Edition
 
+> **Part 3 of 3 in a series.** This repo is the Mozilla Otari Devs Wilding
+> stop, ported from `quizforge-live` (GenAI Works), which grew out of
+> `quizforge` (v1, Build With AI: Basics). Three repos, three contests, one
+> product line — the Otari edition is the one with the multi-model
+> comparison wedge.
+
 **Mozilla Otari "Devs Wilding" Hackathon entry** (Oct 28 – Nov 11, 2026) by David Scott Cain.
 A port of QuizForge Live (GenAI Works Open Agent entry): the same study-companion core —
 generate a quiz from pasted notes, explain answers, adapt difficulty — with the model layer
